@@ -1,4 +1,6 @@
 * [**Introduction**]()
-* [**Installation**]()
+* **Houdini**
+  * [**Installation**]()
+* **SpaceClaim**
 * **Case Study**
-  * [Aneurysm Model]()
+  * [Aneurysm Model w. Houdini]()
