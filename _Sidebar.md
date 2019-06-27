@@ -1,6 +1,4 @@
-[**Introduction**]()
-
-[**Installation**]()
-
-**Case Study**
- * [Aneurysm Model]()
+* [**Introduction**]()
+* [**Installation**]()
+* **Case Study**
+  * [Aneurysm Model]()
